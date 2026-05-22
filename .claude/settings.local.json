@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(pip install *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(python -m pip install -r \"C:\\\\Users\\\\billy\\\\OneDrive\\\\Documents\\\\Projects\\\\Optimizer\\\\requirements.txt\" 2>&1)",
+      "PowerShell(winget install *)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); python --version)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); cd \"C:\\\\Users\\\\billy\\\\OneDrive\\\\Documents\\\\Projects\\\\Optimizer\"; python -m pip install -r requirements.txt 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); cd \"C:\\\\Users\\\\billy\\\\OneDrive\\\\Documents\\\\Projects\\\\Optimizer\"; Start-Process python -ArgumentList \"optimizer.py\" -WorkingDirectory \"C:\\\\Users\\\\billy\\\\OneDrive\\\\Documents\\\\Projects\\\\Optimizer\")"
+    ]
+  }
+}
